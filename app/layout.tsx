@@ -3,6 +3,7 @@ import { Roboto } from 'next/font/google';
 import "./globals.css";
 import Providers from "./providers";
 import { DarkModeProvider } from '@/context/DarkModeContext';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 const roboto = Roboto({
   subsets: ['latin'], // Choose the character subsets you need
   weight: ['400','500','100','900','300', '700'], // Include specific font weights (e.g., normal, bold)
@@ -29,7 +30,7 @@ export default function RootLayout({
           {children}
         </Providers>
         </DarkModeProvider>
-        
+        <SpeedInsights />
       </body>
     </html>
   );
